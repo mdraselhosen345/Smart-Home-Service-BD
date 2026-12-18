@@ -4,6 +4,7 @@ import { Outlet } from 'react-router';
 import Footer from '../pages/Shared/Footer/Footer';
 import Hero from '../pages/Shared/Hero/Hero';
 
+import ChatBox from "../components/ChatBox/ChatBox";
 
 const RootLayout = () => {
     return (
@@ -12,6 +13,7 @@ const RootLayout = () => {
               <Hero></Hero>
               <Outlet></Outlet>
               <Footer></Footer>
+              <ChatBox></ChatBox>
         </div>
     );
 };

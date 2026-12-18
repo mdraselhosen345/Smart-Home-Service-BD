@@ -11,7 +11,7 @@ import {
 } from "react-icons/fa";
 import { ImFacebook2 } from "react-icons/im";
 
-const PHONE = "01782299570";
+const PHONE = "01969723844";
 const FACEBOOK_URL = "https://www.facebook.com/profile.php?id=61596307167530";
 const ADDRESS = "Khagan, Birulia, Savar, Dhaka";
 const DIRECTION_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
